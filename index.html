@@ -7,12 +7,24 @@
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-     <video autoplay muted loop class="video-background">
-        <source src="assets/background_img.mp4" type="video/mp4" >
-    </video>
+  <!-- Background Video -->
+  <video autoplay muted loop class="video-background">
+    <source src="assets/background_img.mp4" type="video/mp4">
+  </video>
+
+  <!-- Header & Navigation -->
   <header>
     <nav>
       <h2>🌤️ WeatherPro</h2>
+
+      <!-- Hamburger Menu for Mobile -->
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Navigation Links -->
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="forecast.html">Forecast</a></li>
@@ -21,6 +33,7 @@
     </nav>
   </header>
 
+  <!-- Main Content -->
   <main class="hero">
     <section class="search-area">
       <h1>Check Your Weather</h1>
@@ -41,10 +54,22 @@
     </section>
   </main>
 
+  <!-- Footer -->
   <footer>
     <p>© 2025 WeatherPro | Welcome</p>
   </footer>
 
+  <!-- Scripts -->
   <script src="script.js"></script>
+
+  <!-- Responsive Navbar Script -->
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('nav ul');
+    
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
 </body>
 </html>
