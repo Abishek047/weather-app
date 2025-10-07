@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Portal</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+     <video autoplay muted loop class="video-background">
+        <source src="assets/background_img.mp4" type="video/mp4" >
+    </video>
+  <header>
+    <nav>
+      <h2>🌤️ WeatherPro</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="forecast.html">Forecast</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="search-area">
+      <h1>Check Your Weather</h1>
+      <input type="text" id="cityInput" placeholder="Enter city/district" />
+      <div class="btns">
+        <button onclick="getWeatherByCity()">Search</button>
+        <button onclick="getWeatherByLocation()">📍 My Location</button>
+      </div>
+    </section>
+
+    <section id="weatherDisplay" class="weather-card hidden">
+      <h2 id="location"></h2>
+      <img id="icon" alt="Weather icon"/>
+      <p id="description"></p>
+      <p><strong>Temp:</strong> <span id="temp"></span> °C</p>
+      <p><strong>Humidity:</strong> <span id="humidity"></span>%</p>
+      <p><strong>Wind:</strong> <span id="wind"></span> km/h</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 WeatherPro | Welcome</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

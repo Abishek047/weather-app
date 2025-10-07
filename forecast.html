@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>5-Day Forecast | WeatherPro</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <video autoplay muted loop class="background">
+        <source src="assets/background_img.mp4" type="video/mp4" >
+    </video>
+  <header>
+    <nav>
+      <h2>🌤️ WeatherPro</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="forecast.html">Forecast</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="search-area">
+      <h1>5-Day Weather Forecast</h1>
+      <input type="text" id="forecastCity" placeholder="Enter city" />
+      <button onclick="getForecast()">Search Forecast</button>
+    </section>
+
+    <section id="forecastContainer" class="forecast-grid">
+      <!-- Forecast cards will appear here -->
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 WeatherPro | Built by You</p>
+  </footer>
+
+  <script src="forecast.js"></script>
+</body>
+</html>
